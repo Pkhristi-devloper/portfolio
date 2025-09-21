@@ -1,0 +1,21 @@
+@font-face {
+  font-family: "font1";
+  src: url("/Lausanne-300.woff2") format("woff2");
+}
+@font-face {
+  font-family: "font2";
+  src: url("/Lausanne-500.woff2") format("woff2");
+}
+
+@import "tailwindcss";
+
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+  background-color: black;
+  color: white;
+  /* overflow-x: hidden; */
+}
+
+
