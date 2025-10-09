@@ -85,13 +85,13 @@ const Projects = () => {
       image: refokus,
     },
   ];
-//     useEffect(() => {
-//   const hasReloaded = sessionStorage.getItem("hasReloaded");
-//   if (!hasReloaded) {
-//     sessionStorage.setItem("hasReloaded", "true");
-//     window.location.reload();
-//   }
-// }, []);
+    useEffect(() => {
+  const hasReloaded = sessionStorage.getItem("hasReloaded");
+  if (!hasReloaded) {
+    sessionStorage.setItem("hasReloaded", "true");
+    window.location.reload();
+  }
+}, []);
 
   gsap.registerPlugin(ScrollTrigger);
   useGSAP(() => {
